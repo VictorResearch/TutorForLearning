@@ -2,7 +2,9 @@
 
 *[English below](#english)*
 
-Plugins, kit e registro aberto para o **Ypatia**, um tutor de estudo com IA que roda no seu computador. Ele ensina pelo porquê, lembra do que você errou e agenda a revisão. Este repositório é o **ecossistema aberto**: qualquer pessoa pode usar, melhorar e criar plugins.
+Plugins, kit e registro aberto para o **Ypatia**, um tutor de estudo com IA que roda no seu computador. Ele ensina pelo porquê, lembra do que você errou e agenda a revisão. Site oficial e downloads: **[ypatiastudy.com](https://ypatiastudy.com)**.
+
+Este repositório é o **ecossistema aberto**: qualquer pessoa pode usar, melhorar e criar plugins.
 
 > **Versão modificada.** O **Ypatia** é um fork do [LearnHarness](https://github.com/amosblomqvist/learnharness) (de Amos Blomqvist, AGPL-3.0), **modificado por Victor Gonçalves Soares**. Não é afiliado ao autor original.
 > *Modified version: a fork of [LearnHarness](https://github.com/amosblomqvist/learnharness) (AGPL-3.0), modified by Victor Gonçalves Soares; not affiliated with the original author.*
@@ -30,6 +32,9 @@ Regras de um plugin:
 - Widgets rodam numa caixa de areia sem rede e sem acesso ao seu computador.
 - Downloads de dados só por https, com sha256.
 
+## Atualizar um plugin (sem reinstalar o app)
+Mude os arquivos do plugin (prompts em `lh/*.md`, widgets, catálogo), **suba a versão** em `plugin.json` e refaça o `registro.json` (o verificador roda junto). Quando o registro novo chega ao GitHub, cada app com aquele plugin **pergunta ao abrir** se a pessoa quer a versão nova; aceitar baixa só os arquivos do plugin, conferindo o sha256 de cada um.
+
 Veja [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Licenças
@@ -45,7 +50,7 @@ O LearnHarness original é de [amosblomqvist/learnharness](https://github.com/am
 
 ## English
 
-Open plugins, a plugin kit and an open registry for **Ypatia** (a modified LearnHarness), an AI study tutor that runs on your computer: it teaches through the *why*, remembers what you got wrong and schedules reviews.
+Open plugins, a plugin kit and an open registry for **Ypatia** (a modified LearnHarness), an AI study tutor that runs on your computer: it teaches through the *why*, remembers what you got wrong and schedules reviews. Website and downloads: **[ypatiastudy.com](https://ypatiastudy.com)**.
 
 - **Use a plugin:** in the app, Settings → Community → Open registry → Install. Each file is checked against its sha256 and the plugin passes the verifier before it is installed.
 - **Create a plugin:** use the [`kit/`](kit) folder with Claude Code (skill `criar-plugin`) or OpenCode (`AGENTS.md`). Run `node kit/lh-plugin.mjs verificar <folder>`; a plugin is ready only when it says `PASSOU` (passed).

@@ -1,8 +1,8 @@
 {
 	"id": "anatomia-3d",
 	"name": "Anatomia 3D",
-	"version": "1.1.1",
-	"description": "Modelos 3D interativos: cérebro (giros, lobos, áreas funcionais, núcleos da base, ventrículos), corpo inteiro (artérias — polígono de Willis ramo a ramo —, nervos, órgãos, ossos) e neurônios reais. Sozinho, é um atlas para girar, cortar e anotar (menu Anatomia 3D); com o plugin de medicina, o tutor mostra os modelos na aula com setas, rótulos e cortes. Novos pacotes de modelos podem ser instalados e atualizados.",
+	"version": "1.2.0",
+	"description": "Modelos 3D interativos: cérebro (giros, lobos, áreas funcionais, núcleos da base, ventrículos), corpo inteiro (artérias — polígono de Willis ramo a ramo —, nervos, órgãos, ossos) e neurônios reais. Sozinho, é um atlas para girar, cortar e anotar (menu Anatomia 3D); com o plugin de medicina, o tutor mostra os modelos na aula com setas, rótulos e cortes. Atalhos por sistema (esqueleto, músculos, artérias, veias, nervos, órgãos), catálogo de fontes 3D abertas (NIH 3D, Z-Anatomy, Open Anatomy, Sketchfab, MorphoSource…) e importação de modelos .glb, .obj, .stl e .ply — de arquivo ou link direto.",
 	"esquema": 2,
 	"app": ">=0.4 <1",
 	"licenca": "CC-BY-SA-4.0 (texto); modelos: CC BY 4.0 (BodyParts3D, NeuroMorpho) e CC BY-SA 3.0 (Brainder)",

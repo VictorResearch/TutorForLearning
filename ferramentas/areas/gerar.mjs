@@ -9,6 +9,7 @@ const aqui = path.dirname(fileURLToPath(import.meta.url));
 const plugins = path.resolve(aqui, "..", "..", "plugins");
 const areas = JSON.parse(fs.readFileSync(path.join(aqui, "areas.json"), "utf-8"));
 const memoria = fs.readFileSync(path.join(aqui, "memoria.md"), "utf-8");
+const comum = fs.readFileSync(path.join(aqui, "comum.md"), "utf-8");
 const ciencias = JSON.parse(fs.readFileSync(path.join(plugins, "interativos-ciencias", "plugin.json"), "utf-8"));
 
 for (const a of areas) {
@@ -16,7 +17,8 @@ for (const a of areas) {
 	fs.mkdirSync(path.join(dir, "lh"), { recursive: true });
 	const widgets = a.interativos.map((id) => ciencias.interativos.widgets.find((w) => w.id === id)).filter(Boolean);
 	const lista = widgets.length ? `\n## Interativos desta área\n\n${widgets.map((w) => `- \`interativos-ciencias/${w.id}\` — ${w.nome}: ${w.descricao}`).join("\n")}\n` : "";
-	fs.writeFileSync(path.join(dir, "lh", "didatica.md"), a.didatica + lista);
+	fs.writeFileSync(path.join(dir, "lh", "didatica.md"), `${a.didatica}
+${comum}${lista}`);
 	fs.writeFileSync(path.join(dir, "lh", "memoria.md"), memoria);
 	const manifesto = {
 		id: a.id,

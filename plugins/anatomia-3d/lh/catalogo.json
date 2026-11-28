@@ -1,0 +1,124 @@
+{
+	"sobre": "Catálogo do plugin Anatomia 3D (editável aqui, sem build do app). 'atalhos' montam cenas com o que já está instalado (nomes FMA em inglês do pacote base); 'fontes' são sites de modelos 3D: com 'url' o app baixa sozinho; sem 'url', o botão abre o site e o estudante instala o arquivo baixado (.glb, .obj, .stl, .ply ou .zip).",
+	"atalhos": [
+		{ "nome": "Esqueleto", "categoria": "Ossos", "estruturas": ["bone organ"] },
+		{ "nome": "Coluna e costelas", "categoria": "Ossos", "estruturas": ["vertebra", "rib"] },
+		{ "nome": "Membro superior (ossos)", "categoria": "Ossos", "estruturas": ["clavicle", "scapula", "humerus"] },
+		{ "nome": "Membro inferior (ossos)", "categoria": "Ossos", "estruturas": ["hip bone", "femur", "tibia"] },
+		{ "nome": "Crânio e dentes", "categoria": "Ossos", "estruturas": ["mandible", "tooth"] },
+		{ "nome": "Músculos do corpo", "categoria": "Músculos", "estruturas": ["muscle organ"] },
+		{ "nome": "Músculos da cabeça", "categoria": "Músculos", "estruturas": ["muscle of head"] },
+		{ "nome": "Músculos do tronco e diafragma", "categoria": "Músculos", "estruturas": ["muscle of trunk", "muscle of thorax", "intercostal muscle", "diaphragm"] },
+		{ "nome": "Músculos do braço", "categoria": "Músculos", "estruturas": ["muscle of arm"] },
+		{ "nome": "Músculos da perna", "categoria": "Músculos", "estruturas": ["muscle of leg"] },
+		{ "nome": "Artérias", "categoria": "Vasos", "estruturas": ["artery"] },
+		{ "nome": "Aorta", "categoria": "Vasos", "estruturas": ["ascending aorta", "arch of aorta", "descending aorta", "abdominal aorta"] },
+		{ "nome": "Veias", "categoria": "Vasos", "estruturas": ["vein"] },
+		{ "nome": "Nervos", "categoria": "Nervos", "estruturas": ["nerve", "cranial nerve"] },
+		{ "nome": "Órgãos do abdome", "categoria": "Órgãos", "estruturas": ["esophagus", "stomach", "duodenum", "pancreas", "spleen", "gallbladder", "kidney", "urinary bladder"] },
+		{ "nome": "Rins e bexiga", "categoria": "Órgãos", "estruturas": ["kidney", "urinary bladder"] },
+		{ "nome": "Traqueia e esôfago", "categoria": "Órgãos", "estruturas": ["trachea", "esophagus"] },
+		{ "nome": "Cerebelo e tronco", "categoria": "Cérebro", "estruturas": ["cerebellum", "midbrain"] }
+	],
+	"fontes": [
+		{
+			"id": "nih-3d",
+			"nome": "NIH 3D (Heart Library e mais)",
+			"categorias": ["Órgãos", "Vasos", "Ossos", "Cérebro"],
+			"descricao": "Biblioteca dos Institutos Nacionais de Saúde dos EUA: corações (inclusive cardiopatias congênitas), ossos, órgãos e estruturas do cérebro, muitos feitos de exames reais.",
+			"licenca": "varia por modelo (muitos CC BY ou domínio público) — confira na página",
+			"pagina": "https://3d.nih.gov/",
+			"como": "Abra um modelo → Download → escolha STL, GLB ou OBJ. Depois, aqui: “instalar arquivo”."
+		},
+		{
+			"id": "nih-3d-coracao",
+			"nome": "NIH 3D — Heart Library",
+			"categorias": ["Órgãos", "Vasos"],
+			"descricao": "Coleção de corações normais e com cardiopatias congênitas, segmentados de tomografia e ressonância.",
+			"licenca": "varia por modelo — confira na página",
+			"pagina": "https://3d.nih.gov/collections/heart-library",
+			"como": "Escolha o coração → Download (STL/GLB) → instale o arquivo aqui."
+		},
+		{
+			"id": "z-anatomy",
+			"nome": "Z-Anatomy",
+			"categorias": ["Ossos", "Músculos", "Órgãos", "Vasos", "Nervos", "Cérebro"],
+			"descricao": "Atlas 3D aberto do corpo inteiro, com milhares de estruturas nomeadas (base: BodyParts3D, com muita coisa refeita).",
+			"licenca": "CC BY-SA 4.0",
+			"pagina": "https://github.com/Z-Anatomy/Models-of-human-anatomy",
+			"como": "O modelo vem em .blend: abra no Blender (grátis), selecione o sistema e use File → Export → glTF 2.0 (.glb). Instale o .glb aqui."
+		},
+		{
+			"id": "open-anatomy",
+			"nome": "Open Anatomy (atlases do SPL/Harvard)",
+			"categorias": ["Cérebro", "Órgãos", "Ossos"],
+			"descricao": "Atlas de cérebro, cabeça e pescoço, abdome, joelho e outros, segmentados de exames e com nomes.",
+			"licenca": "varia por atlas (em geral livre para uso acadêmico) — confira na página",
+			"pagina": "https://www.openanatomy.org/",
+			"como": "Baixe o atlas; abra no 3D Slicer (grátis) e exporte as estruturas como .obj ou .stl (Segment Editor → Export to files). Instale o .zip com os arquivos aqui."
+		},
+		{
+			"id": "sketchfab",
+			"nome": "Sketchfab — anatomia",
+			"categorias": ["Ossos", "Músculos", "Órgãos", "Vasos", "Nervos", "Cérebro"],
+			"descricao": "Milhares de modelos de anatomia feitos por universidades, museus e artistas; filtre por 'Downloadable'.",
+			"licenca": "varia por modelo (use os CC BY / CC0) — confira na página",
+			"pagina": "https://sketchfab.com/search?q=anatomy&type=models&features=downloadable",
+			"como": "Entre com uma conta grátis → Download 3D Model → glTF (.glb) ou o formato original. Instale aqui."
+		},
+		{
+			"id": "morphosource",
+			"nome": "MorphoSource",
+			"categorias": ["Ossos"],
+			"descricao": "Repositório de ossos e crânios escaneados (tomografia e superfície), humanos e de outras espécies.",
+			"licenca": "varia por modelo — confira na página",
+			"pagina": "https://www.morphosource.org/",
+			"como": "Crie a conta grátis, peça o download da malha (.ply ou .stl) e instale aqui."
+		},
+		{
+			"id": "bodyparts3d",
+			"nome": "BodyParts3D (DBCLS)",
+			"categorias": ["Ossos", "Músculos", "Órgãos", "Vasos", "Nervos"],
+			"descricao": "A fonte do corpo inteiro do pacote base (já instalado). O site oficial tem as malhas originais em OBJ.",
+			"licenca": "CC BY 4.0",
+			"pagina": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+			"como": "Já está no pacote base — use a busca e os atalhos acima. O download do site é grande (vários GB) e os arquivos têm códigos (FJ…) em vez de nomes."
+		},
+		{
+			"id": "brainder",
+			"nome": "Brain for Blender (Brainder)",
+			"categorias": ["Cérebro"],
+			"descricao": "Superfícies do córtex (pial, substância branca, inflada) partidas pelos atlas do FreeSurfer. A fonte do cérebro do pacote base.",
+			"licenca": "CC BY-SA 3.0",
+			"pagina": "https://brainder.org/research/brain-for-blender/",
+			"como": "Baixe a versão .ply ou .obj, descompacte o .tar.bz2 (7-Zip) e instale o .zip com os arquivos aqui."
+		},
+		{
+			"id": "scalable-brain-atlas",
+			"nome": "Scalable Brain Atlas",
+			"categorias": ["Cérebro"],
+			"descricao": "Atlas do cérebro humano e de animais para navegar no navegador, com regiões e conexões.",
+			"licenca": "varia por atlas — confira na página",
+			"pagina": "https://scalablebrainatlas.incf.org/",
+			"como": "Para estudar no navegador; alguns atlas oferecem malhas 3D para baixar."
+		},
+		{
+			"id": "neuromorpho",
+			"nome": "NeuroMorpho.Org",
+			"categorias": ["Cérebro", "Nervos"],
+			"descricao": "Mais de 200 mil neurônios reconstruídos (SWC). Os neurônios do pacote base vêm daqui.",
+			"licenca": "cite o laboratório de origem de cada neurônio",
+			"pagina": "https://neuromorpho.org/",
+			"como": "Já há neurônios no pacote base. Novos .swc podem ser adicionados num pacote (pacote.json) — veja o guia do plugin."
+		},
+		{
+			"id": "anatomytool",
+			"nome": "AnatomyTOOL",
+			"categorias": ["Ossos", "Músculos", "Órgãos"],
+			"descricao": "Material aberto de ensino de anatomia (imagens, modelos e roteiros), feito por professores de anatomia.",
+			"licenca": "CC BY / CC BY-SA na maior parte — confira na página",
+			"pagina": "https://anatomytool.org/",
+			"como": "Modelos 3D, quando houver, saem em .stl/.obj: instale aqui."
+		}
+	]
+}

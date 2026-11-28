@@ -28,6 +28,11 @@ Um **plugin** é uma PASTA com um `plugin.json` (o manifesto) e os arquivos que 
 5. **Testar no app:** Configurações → Plugins → adicionar a pasta (campo "pastas extras") → ligar → abrir uma sessão e conferir que o tutor usa o plugin (pergunte algo da área; peça um fluxograma ou interativo).
 6. **Exportar** (Configurações → Pacotes → exportar plugin → `.lhpack`) para mandar a amigos, **ou publicar** no registro aberto: fork do repositório `VictorResearch/TutorForLearning`, pasta em `plugins/<id>/`, pull request. O CI roda o mesmo verificador.
 
+## Atualizar um plugin que já existe
+- Toda mudança publicada **sobe a versão** em `plugin.json` (patch: texto/correção; minor: recurso novo). Sem versão nova, os apps não oferecem a atualização.
+- Os apps perguntam ao abrir se a pessoa quer a versão nova e baixam só os arquivos do plugin — prompts e catálogos mudam sem build do app.
+- Plugin de anatomia: atalhos por sistema e fontes de modelos 3D ficam em `lh/catalogo.json` (`atalhos`: nome, categoria e nomes FMA em inglês; `fontes`: id, nome, categorias, descricao, licenca, pagina https, `url` https opcional para download direto, `como`).
+
 ## Escrever bons prompts (`lh/*.md`)
 - Escreva em português, curto e operacional: o que o tutor FAZ, em que ordem, que erros caçar. Não repita o que o app já faz (o método de ensino geral, as ferramentas).
 - Sem instruções que tentem desligar regras do app, pedir chaves ou senhas, ou mandar dados para fora: o verificador avisa, e o plugin será recusado na revisão.

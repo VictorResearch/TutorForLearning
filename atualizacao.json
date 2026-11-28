@@ -1,0 +1,27 @@
+{
+	"versao": "0.9.3",
+	"publicada": "2026-11-28",
+	"notas": "",
+	"arquivos": {
+		"windows-x64": {
+			"url": "https://github.com/VictorResearch/TutorForLearning/releases/download/v0.9.3/Ypatia-0.9.3-x64-setup.exe",
+			"sha256": "87459419489ba9bdaf77aad97b6873c8a2e535f9ce33f38293f371ae210140a8",
+			"tamanho": 173921244
+		},
+		"mac-arm64": {
+			"url": "https://github.com/VictorResearch/TutorForLearning/releases/download/v0.9.3/Ypatia-0.9.3-arm64.dmg",
+			"sha256": "2f4059fe20742745c16f887d7f7ce958794808ff61e1700eee9a9d21480c0722",
+			"tamanho": 183903672
+		},
+		"mac-x64": {
+			"url": "https://github.com/VictorResearch/TutorForLearning/releases/download/v0.9.3/Ypatia-0.9.3.dmg",
+			"sha256": "d065549e8ab442bcba9eb5478153a828364a60fcd07750f2a3de65977faefa0a",
+			"tamanho": 191825158
+		},
+		"android": {
+			"url": "https://github.com/VictorResearch/TutorForLearning/releases/download/v0.9.3/Ypatia-0.9.3.apk",
+			"sha256": "d92c9bac425120930f99f56b8d9b67838399e5d9cb0172f05fb4eed35f2e5a15",
+			"tamanho": 13271379
+		}
+	}
+}

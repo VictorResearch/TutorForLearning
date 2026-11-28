@@ -1,15 +1,15 @@
 {
 	"formato": "lh-registro",
 	"esquema": 1,
-	"atualizado": "2026-11-25",
+	"atualizado": "2026-11-28",
 	"base": "https://raw.githubusercontent.com/VictorResearch/TutorForLearning/main/",
 	"entradas": [
 		{
 			"tipo": "plugin",
 			"id": "anatomia-3d",
 			"nome": "Anatomia 3D",
-			"versao": "1.1.1",
-			"descricao": "Modelos 3D interativos: cérebro (giros, lobos, áreas funcionais, núcleos da base, ventrículos), corpo inteiro (artérias — polígono de Willis ramo a ramo —, nervos, órgãos, ossos) e neurônios reais. Sozinho, é um atlas para girar, cortar e anotar (menu Anatomia 3D); com o plugin de medicina, o tutor mostra os modelos na aula com setas, rótulos e cortes. Novos pacotes de modelos podem ser instalados e atualizados.",
+			"versao": "1.2.0",
+			"descricao": "Modelos 3D interativos: cérebro (giros, lobos, áreas funcionais, núcleos da base, ventrículos), corpo inteiro (artérias — polígono de Willis ramo a ramo —, nervos, órgãos, ossos) e neurônios reais. Sozinho, é um atlas para girar, cortar e anotar (menu Anatomia 3D); com o plugin de medicina, o tutor mostra os modelos na aula com setas, rótulos e cortes. Atalhos por sistema (esqueleto, músculos, artérias, veias, nervos, órgãos), catálogo de fontes 3D abertas (NIH 3D, Z-Anatomy, Open Anatomy, Sketchfab, MorphoSource…) e importação de modelos .glb, .obj, .stl e .ply — de arquivo ou link direto.",
 			"app": ">=0.4 <1",
 			"licenca": "CC-BY-SA-4.0 (texto); modelos: CC BY 4.0 (BodyParts3D, NeuroMorpho) e CC BY-SA 3.0 (Brainder)",
 			"autores": [
@@ -25,7 +25,12 @@
 				{
 					"caminho": "assinatura.json",
 					"tamanho": 239,
-					"sha256": "fe93dbe294565e3dcbfb83777b16f083835415470fe832d2775f9f9d37ba3e92"
+					"sha256": "b2161147410a7dd83359c330c313e1ff01ecb845bca26a0d8578ebbbd83a8657"
+				},
+				{
+					"caminho": "lh/catalogo.json",
+					"tamanho": 7614,
+					"sha256": "7ee44123cf6a38e452e06e2209b31cb4a732615eb2b4baaf25dad9ef116460d4"
 				},
 				{
 					"caminho": "lh/ensino-anatomia.md",
@@ -34,8 +39,8 @@
 				},
 				{
 					"caminho": "plugin.json",
-					"tamanho": 1397,
-					"sha256": "3af85f278475054e34199903e42f4293df3156149eca189a9bc3c97fede238f7"
+					"tamanho": 1591,
+					"sha256": "419fc57d62563c8b453cb7562b373fe48ead4c69baa961f793f11e3f59fcc654"
 				}
 			],
 			"avisos": 0
@@ -44,7 +49,7 @@
 			"tipo": "plugin",
 			"id": "biologia",
 			"nome": "Biologia",
-			"versao": "1.0.1",
+			"versao": "1.1.0",
 			"descricao": "Biologia do ensino médio (célula, genética, evolução, fisiologia, ecologia) pela função e pela evolução: para que serve, como surgiu. Interativos de Punnett, mitose e Frank-Starling.",
 			"app": ">=0.4 <1",
 			"licenca": "CC-BY-SA-4.0",
@@ -64,12 +69,12 @@
 				{
 					"caminho": "assinatura.json",
 					"tamanho": 239,
-					"sha256": "ab32edfcdb58c8a1f2233b3e014fc6e86a6934dd6b44545f25ba726546737ac1"
+					"sha256": "ca262457cbc770a9b2150876bfd9da378206a08509ce2cb1553c38d5104f5bf0"
 				},
 				{
 					"caminho": "lh/didatica.md",
-					"tamanho": 1511,
-					"sha256": "96da5df335f8bfbe9f6781dc5893630e10a1aaa426c7dbad1b050211f0728dec"
+					"tamanho": 4954,
+					"sha256": "24a8c74b5a471990a73bd5509dde06ecfa46ec813d49cbab26bde8a20953c8c7"
 				},
 				{
 					"caminho": "lh/memoria.md",
@@ -79,7 +84,7 @@
 				{
 					"caminho": "plugin.json",
 					"tamanho": 743,
-					"sha256": "1e5dfe8c7f2283c33e79f9aa344e8293642f8c059b12ea5014d76f2a872a7e9f"
+					"sha256": "9d4479136cb3b0f8361c86e07fb6799a932d66c7b0de191396845faaf2944c58"
 				}
 			],
 			"avisos": 0
@@ -88,7 +93,7 @@
 			"tipo": "plugin",
 			"id": "fisica",
 			"nome": "Física",
-			"versao": "1.0.1",
+			"versao": "1.1.0",
 			"descricao": "Física do ensino médio (mecânica, energia, ondas, óptica, eletricidade, termodinâmica) pelo modelo: o que entra, o que conserva, o que muda. Interativos de plano inclinado, colisões e lentes.",
 			"app": ">=0.4 <1",
 			"licenca": "CC-BY-SA-4.0",
@@ -108,12 +113,12 @@
 				{
 					"caminho": "assinatura.json",
 					"tamanho": 239,
-					"sha256": "940b74fce0cf2c06aeaaf870447e5bb24e05876178a4c257de4800103ed1cff3"
+					"sha256": "f2ed4b6737b8cc0cb279919a902a1fae043c12a0957bdf631b071b5835450d55"
 				},
 				{
 					"caminho": "lh/didatica.md",
-					"tamanho": 1535,
-					"sha256": "0c99df23c1b91472d9dedede130a412054973bcee2e8a16e70223fb29e92d577"
+					"tamanho": 4991,
+					"sha256": "6edeb16beeaad765107baa71b46e20521a09fc6e4b45b58d4c62e7b986d0d4e1"
 				},
 				{
 					"caminho": "lh/memoria.md",
@@ -123,7 +128,7 @@
 				{
 					"caminho": "plugin.json",
 					"tamanho": 746,
-					"sha256": "39ff15413562d47e673ad6708361847854942fc292493f5e6d6448a8096fe9db"
+					"sha256": "8f4b9704750b408c3f5bc951a19de2a6fbef72472d599f296c4be45b21dd7bf5"
 				}
 			],
 			"avisos": 0
@@ -314,7 +319,7 @@
 			"tipo": "plugin",
 			"id": "matematica",
 			"nome": "Matemática",
-			"versao": "1.0.1",
+			"versao": "1.1.0",
 			"descricao": "Matemática do ensino médio ao início da faculdade (funções, geometria, trigonometria, probabilidade, cálculo) ensinada pelo porquê: prever, mexer no interativo, explicar. Usa as suas notas, os interativos de ciências e a revisão espaçada.",
 			"app": ">=0.4 <1",
 			"licenca": "CC-BY-SA-4.0",
@@ -334,12 +339,12 @@
 				{
 					"caminho": "assinatura.json",
 					"tamanho": 239,
-					"sha256": "f65e766c9cb9d0de0b62bbb849acc61b2fce404ea1d0f9855b78a765879b75fe"
+					"sha256": "736bc849a0ae89684f5399abc2c407021aa7fc5ea50a138dbeca10b78ae553bc"
 				},
 				{
 					"caminho": "lh/didatica.md",
-					"tamanho": 2186,
-					"sha256": "352887fab7db42db4bfae9f43d6d20321befd4a33b40afafac2424f4467fb0a6"
+					"tamanho": 5557,
+					"sha256": "d40cedc34a0e305578a2b1690dc3c2c39190acf3009e5e8daa36c05859bb38ef"
 				},
 				{
 					"caminho": "lh/memoria.md",
@@ -349,7 +354,7 @@
 				{
 					"caminho": "plugin.json",
 					"tamanho": 805,
-					"sha256": "de5977be9e9589cb35e0a36bec0fcced7590b9188d56dc922d376dcff71540ad"
+					"sha256": "f8d906e5659cd21ea63199a909e90add3e2f2e5a18a252fa6475e6ef16e9e00e"
 				}
 			],
 			"avisos": 0
@@ -415,7 +420,7 @@
 			"tipo": "plugin",
 			"id": "programacao",
 			"nome": "Programação",
-			"versao": "1.0.1",
+			"versao": "1.1.0",
 			"descricao": "Lógica e programação (JavaScript e Python) com exercícios que rodam numa caixa de areia dentro do app, corrigidos por testes, e comentário do tutor sobre a diferença para uma solução de referência.",
 			"app": ">=0.4 <1",
 			"licenca": "CC-BY-SA-4.0",
@@ -432,12 +437,12 @@
 				{
 					"caminho": "assinatura.json",
 					"tamanho": 239,
-					"sha256": "63a5e6d516b061c9deb17833e228cbc914328250beb09be2f1cac86f320e5e7f"
+					"sha256": "050332a149cd2da10c1daca462c8fbb7edbbe37891204e67995a4833200c1349"
 				},
 				{
 					"caminho": "lh/didatica.md",
-					"tamanho": 921,
-					"sha256": "ca3f232d135666f4a32824228d731c023edb1bfd041550e353ca62bd64e9c32f"
+					"tamanho": 4245,
+					"sha256": "6384999dd8a910308fd11ed7e47814577e058eb169729bb141c0dc04e0aa7007"
 				},
 				{
 					"caminho": "lh/memoria.md",
@@ -447,7 +452,7 @@
 				{
 					"caminho": "plugin.json",
 					"tamanho": 710,
-					"sha256": "1f044ec58518bde67cc8d148f846d1d8a0c84e1a4e2214660fbe588413369e41"
+					"sha256": "1f73a0d47ab7e16ee4c1931fdb149c31a2251061a6bd6862dad373585a47379c"
 				}
 			],
 			"avisos": 0
@@ -456,7 +461,7 @@
 			"tipo": "plugin",
 			"id": "quimica",
 			"nome": "Química",
-			"versao": "1.0.1",
+			"versao": "1.1.0",
 			"descricao": "Química do ensino médio (estrutura, ligações, estequiometria, soluções, equilíbrio, ácido-base, orgânica) do nível das partículas ao laboratório. Interativo de titulação.",
 			"app": ">=0.4 <1",
 			"licenca": "CC-BY-SA-4.0",
@@ -476,12 +481,12 @@
 				{
 					"caminho": "assinatura.json",
 					"tamanho": 239,
-					"sha256": "ab81c1f1a259655d9de37b3ab4f5c7ac8b4ec50cd5f034f36b7966f9b132b778"
+					"sha256": "87597dd6d4d1ce73f785141476a70109b6259d2a0cee0ea40dd49513d529a292"
 				},
 				{
 					"caminho": "lh/didatica.md",
-					"tamanho": 1012,
-					"sha256": "56314927daaeade620a3e018506c96f09d8f7d7c8b14667be90707ead8797d07"
+					"tamanho": 4443,
+					"sha256": "4e3438365c276e9e0d984d2d0861cd73b1620e9a3403ad4a17fe9d79be77e8f7"
 				},
 				{
 					"caminho": "lh/memoria.md",
@@ -491,7 +496,7 @@
 				{
 					"caminho": "plugin.json",
 					"tamanho": 735,
-					"sha256": "bfbd068bd091ca2ba28e06eff96eefa2c4bb12f313ffbedb4fe85f05a190d19d"
+					"sha256": "fa6ff4d94198c7bfcfe6e744af7e6d9801ce5d0099f7027ee11b8411146f7c23"
 				}
 			],
 			"avisos": 0
@@ -528,7 +533,7 @@
 			"tipo": "plugin",
 			"id": "vestibular",
 			"nome": "Vestibular e ENEM",
-			"versao": "1.0.1",
+			"versao": "1.1.0",
 			"descricao": "Preparação para o ENEM e vestibulares: competências e habilidades da matriz do ENEM, leitura de enunciado, interpretação de gráficos e textos, redação. Combina com os plugins de cada matéria e com o módulo de provas e cronograma do app.",
 			"app": ">=0.4 <1",
 			"licenca": "CC-BY-SA-4.0",
@@ -548,12 +553,12 @@
 				{
 					"caminho": "assinatura.json",
 					"tamanho": 239,
-					"sha256": "c289f28441a28574bdcbfdd4b2eaffd33b498c1172e40b0587cb448a4438b77c"
+					"sha256": "1609e44bf8687e11ffad2ef338b0d1e2c466e88114daa3a8ae0a986553e8792e"
 				},
 				{
 					"caminho": "lh/didatica.md",
-					"tamanho": 1895,
-					"sha256": "5eb87c169f2e8133051f5e5b86b3bd12e624f5db14327f0152b86f87ec72f0c8"
+					"tamanho": 5186,
+					"sha256": "afa1fd90730187900aa617387ab29fa56db632a5f4e50c469677de699e63479d"
 				},
 				{
 					"caminho": "lh/memoria.md",
@@ -563,7 +568,7 @@
 				{
 					"caminho": "plugin.json",
 					"tamanho": 809,
-					"sha256": "9fcd3b12d1a13052b217db3fcd799e3f1b4cf05ce4228e0ca7cfc6d1795c838c"
+					"sha256": "8199dd0a74a79118c01b1f5b35fff3f1af8eb9704b6d41ce4a7ad3f34dbdafea"
 				}
 			],
 			"avisos": 0
@@ -608,8 +613,8 @@
 			"arquivos": [
 				{
 					"caminho": ".claude/skills/criar-plugin/SKILL.md",
-					"tamanho": 6567,
-					"sha256": "68b82b6d81eed2a6973a16f7ceb5a335f3872f32530b979f4be5ba3c2c0d1131"
+					"tamanho": 7181,
+					"sha256": "6994e4a3f983dbf4dc5b156aa35dbc4f76f7a4b5168d960354d3601417c9d6e1"
 				},
 				{
 					"caminho": "AGENTS.md",

@@ -1,5 +1,6 @@
 {
 	"nome": "Ypatia",
+	"site": "https://ypatiastudy.com",
 	"icone": "https://raw.githubusercontent.com/VictorResearch/TutorForLearning/main/marca/icone.png?v=2",
 	"aviso": "Ypatia é uma versão modificada do LearnHarness, por Victor Gonçalves Soares.",
 	"original": { "nome": "LearnHarness", "url": "https://github.com/amosblomqvist/learnharness" },
