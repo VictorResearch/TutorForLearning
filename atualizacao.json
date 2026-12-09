@@ -1,27 +1,27 @@
 {
-	"versao": "0.9.3",
-	"publicada": "2026-11-28",
-	"notas": "",
+	"versao": "0.9.4",
+	"publicada": "2026-12-09",
+	"notas": "OSCE nos casos clínicos, cortar alternativas, gerador por pauta e estilo de prova, pontos e placar entre amigos",
 	"arquivos": {
 		"windows-x64": {
-			"url": "https://github.com/VictorResearch/TutorForLearning/releases/download/v0.9.3/Ypatia-0.9.3-x64-setup.exe",
-			"sha256": "87459419489ba9bdaf77aad97b6873c8a2e535f9ce33f38293f371ae210140a8",
-			"tamanho": 173921244
+			"url": "https://github.com/VictorResearch/TutorForLearning/releases/download/v0.9.4/Ypatia-0.9.4-x64-setup.exe",
+			"sha256": "507ca0493e34f00898f209c2526ac7e0dcaf2d4c8bd71febf7d932c3e3adc598",
+			"tamanho": 174634761
 		},
 		"mac-arm64": {
-			"url": "https://github.com/VictorResearch/TutorForLearning/releases/download/v0.9.3/Ypatia-0.9.3-arm64.dmg",
-			"sha256": "2f4059fe20742745c16f887d7f7ce958794808ff61e1700eee9a9d21480c0722",
-			"tamanho": 183903672
+			"url": "https://github.com/VictorResearch/TutorForLearning/releases/download/v0.9.4/Ypatia-0.9.4-arm64.dmg",
+			"sha256": "139a21d9fae26954f32b42e98cbc71dd31de2b1be4b8e275749047ab557aab16",
+			"tamanho": 184712878
 		},
 		"mac-x64": {
-			"url": "https://github.com/VictorResearch/TutorForLearning/releases/download/v0.9.3/Ypatia-0.9.3.dmg",
-			"sha256": "d065549e8ab442bcba9eb5478153a828364a60fcd07750f2a3de65977faefa0a",
-			"tamanho": 191825158
+			"url": "https://github.com/VictorResearch/TutorForLearning/releases/download/v0.9.4/Ypatia-0.9.4.dmg",
+			"sha256": "e6a337ed806590b3bde7a9799ca0436e54b07ff51c43c962363dfb18d0f61b01",
+			"tamanho": 192677955
 		},
 		"android": {
-			"url": "https://github.com/VictorResearch/TutorForLearning/releases/download/v0.9.3/Ypatia-0.9.3.apk",
-			"sha256": "d92c9bac425120930f99f56b8d9b67838399e5d9cb0172f05fb4eed35f2e5a15",
-			"tamanho": 13271379
+			"url": "https://github.com/VictorResearch/TutorForLearning/releases/download/v0.9.4/Ypatia-0.9.4.apk",
+			"sha256": "38d7f5a7b6a4cd1be0c1361ef36ae7d30e6d69244a71afa46500c64e124a3727",
+			"tamanho": 13505010
 		}
 	}
 }
