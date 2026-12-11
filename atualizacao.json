@@ -1,27 +1,27 @@
 {
-	"versao": "0.9.4",
-	"publicada": "2026-12-09",
-	"notas": "OSCE nos casos clínicos, cortar alternativas, gerador por pauta e estilo de prova, pontos e placar entre amigos",
+	"versao": "0.9.7",
+	"publicada": "2026-12-11",
+	"notas": "Guia rápido, aparência ajustável (modo claro, tamanho, fontes, cores, abas), system prompt dos plugins editável, questões mais bem calibradas e busca mais leve.",
 	"arquivos": {
 		"windows-x64": {
-			"url": "https://github.com/VictorResearch/TutorForLearning/releases/download/v0.9.4/Ypatia-0.9.4-x64-setup.exe",
-			"sha256": "507ca0493e34f00898f209c2526ac7e0dcaf2d4c8bd71febf7d932c3e3adc598",
-			"tamanho": 174634761
+			"url": "https://github.com/VictorResearch/TutorForLearning/releases/download/v0.9.7/Ypatia-0.9.7-x64-setup.exe",
+			"sha256": "fbbb0971e26759f368978e6899357b70d07b088ca0d1867f68716173065fea89",
+			"tamanho": 174936792
 		},
 		"mac-arm64": {
-			"url": "https://github.com/VictorResearch/TutorForLearning/releases/download/v0.9.4/Ypatia-0.9.4-arm64.dmg",
-			"sha256": "139a21d9fae26954f32b42e98cbc71dd31de2b1be4b8e275749047ab557aab16",
-			"tamanho": 184712878
+			"url": "https://github.com/VictorResearch/TutorForLearning/releases/download/v0.9.7/Ypatia-0.9.7-arm64.dmg",
+			"sha256": "d73643bf7377eb561183f410c1ef0a269952903797773b46fa1ccd9128dcea6b",
+			"tamanho": 185076585
 		},
 		"mac-x64": {
-			"url": "https://github.com/VictorResearch/TutorForLearning/releases/download/v0.9.4/Ypatia-0.9.4.dmg",
-			"sha256": "e6a337ed806590b3bde7a9799ca0436e54b07ff51c43c962363dfb18d0f61b01",
-			"tamanho": 192677955
+			"url": "https://github.com/VictorResearch/TutorForLearning/releases/download/v0.9.7/Ypatia-0.9.7.dmg",
+			"sha256": "f33b5cae193016051b7d6b7cf742368736d6ef585ec4598d0185720d758fd6ae",
+			"tamanho": 192957135
 		},
 		"android": {
-			"url": "https://github.com/VictorResearch/TutorForLearning/releases/download/v0.9.4/Ypatia-0.9.4.apk",
-			"sha256": "38d7f5a7b6a4cd1be0c1361ef36ae7d30e6d69244a71afa46500c64e124a3727",
-			"tamanho": 13505010
+			"url": "https://github.com/VictorResearch/TutorForLearning/releases/download/v0.9.7/Ypatia-0.9.7.apk",
+			"sha256": "c31f44318fc47f613fb6685a8bd40c08aaeb36d00803ec9b851b450c197103d1",
+			"tamanho": 13546992
 		}
 	}
 }
